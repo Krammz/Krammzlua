@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-pixel {
+    font-family: 'Press Start 2P', monospace, cursive;
+  }
+  .font-rajdhani {
+    font-family: 'Rajdhani', sans-serif;
+  }
+}
+
+/* Custom classic button styles */
+.btn-classic-masuk {
+  position: relative;
+  background: linear-gradient(180deg, #38bdf8 0%, #0284c7 40%, #0369a1 80%, #075985 100%);
+  border: 4px solid #bae6fd;
+  box-shadow: 
+    0 0 0 3px #082f49,
+    0 8px 0 3px #033758,
+    0 12px 25px rgba(56, 189, 248, 0.6),
+    inset 0 3px 0 rgba(255, 255, 255, 0.6),
+    inset 0 -4px 0 rgba(0, 0, 0, 0.4);
+  transition: all 0.12s cubic-bezier(0.4, 0, 0.2, 1);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.btn-classic-masuk:hover {
+  transform: translateY(-2px);
+  box-shadow: 
+    0 0 0 3px #082f49,
+    0 10px 0 3px #033758,
+    0 16px 30px rgba(56, 189, 248, 0.8),
+    inset 0 4px 0 rgba(255, 255, 255, 0.8),
+    inset 0 -4px 0 rgba(0, 0, 0, 0.4);
+  filter: brightness(1.1);
+}
+
+.btn-classic-masuk:active {
+  transform: translateY(6px);
+  box-shadow: 
+    0 0 0 3px #082f49,
+    0 2px 0 3px #033758,
+    0 4px 10px rgba(56, 189, 248, 0.4),
+    inset 0 2px 0 rgba(0, 0, 0, 0.3),
+    inset 0 -2px 0 rgba(255, 255, 255, 0.2);
+}
+
+/* Scanline and CRT effects for Gojo landing */
+.scanlines {
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%, 
+    rgba(0, 0, 0, 0.25) 50%
+  ), linear-gradient(
+    90deg,
+    rgba(255, 0, 0, 0.03),
+    rgba(0, 255, 0, 0.01),
+    rgba(0, 0, 255, 0.03)
+  );
+  background-size: 100% 4px, 6px 100%;
+  pointer-events: none;
+}
+
+/* Glowing text effects */
+.glow-cyan {
+  text-shadow: 0 0 10px rgba(56, 189, 248, 0.8), 0 0 20px rgba(56, 189, 248, 0.5), 0 0 30px rgba(56, 189, 248, 0.3);
+}
+
+.glow-purple {
+  text-shadow: 0 0 10px rgba(168, 85, 247, 0.8), 0 0 20px rgba(168, 85, 247, 0.5), 0 0 30px rgba(168, 85, 247, 0.3);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #090d16;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #38bdf8;
+}
+
