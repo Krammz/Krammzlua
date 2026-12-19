@@ -17,3 +17,21 @@
 ## Known samples
 - Airbrake_ByAbiel_V1.lua md5 98aa8d3b6a69d82bca3e9ae1aa78e502 — reconstructed, ~/workspace/deobf/airbrake/
 - Airbrake_V2_ByAbiel.lua md5 09626ab9cd94a3474590a62a7f3b8127 — same family, 51 KB, manual queue
+
+## Pipeline total (2026-12-20)
+Urutan: anti-stealer gate -> disrobe deobfuscate -> disrobe decompile -> capture tracer (hook load/loadstring, tangkap payload) -> trace sandbox luajit32/64 -> known-script mapping -> engine analyzeBuffer.
+Kirim hanya script asli bersih total, code saja. Dilarang kirim register dump/trace mentah/sebagian/masih obf.
+No manual, no antrean. Sama di chat dan Discord #deobfuscator.
+
+## Terbukti tembus
+- Yasugami/Encrypt By Yasu: capture tracer tangkap payload load() bersih (spgun_segel -> YasgunCommand /yasgun /yasbypass)
+- LuaObfuscator.com Alpha 0.10.9: trace + rekonstruksi (Airbrake V1/V2)
+- MoonSec V3: layer-1 string table + trace (Kenji Menu, AUTO_PENAMBANG)
+- Prometheus/WeAreDevs: string table dibuka penuh (Skyz-Troll2)
+- LuaJIT 32/64: decompile + trace identitas (VoiceChanger 2.4, No Spread /ks, IkanCPRP /kikan)
+- Loader download: capture tracer
+- Hex/Base64/RC4/XOR/escape: engine decode
+
+## Belum tembus total
+- VM blob custom (UltraFuck_Crack, 549KB, 3 string polos)
+- Luraph/IronBrew2/AztupBrew/DarkSec/Boronide/PSU/SLua/Hercules/MoonSec V1-V2: dikenali disrobe, belum sampel tes
